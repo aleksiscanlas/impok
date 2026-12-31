@@ -1,0 +1,16 @@
+{
+  "name": "Impok Budget Tracker",
+  "short_name": "Impok",
+  "description": "A private budget tracker that keeps your data on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1120",
+  "theme_color": "#4f3fd1",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "shortcuts": [{ "name": "Add transaction", "url": "./?add=1" }]
+}
